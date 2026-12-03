@@ -1,18 +1,41 @@
 import type { ProjectItem } from "@/types/portfolio";
 
 /**
- * Add one entry per project below — no layout edits required.
- * Example:
- * {
- *   id: "portfolio-site",
- *   title: "Fullstack Portfolio",
- *   summary: "One-page portfolio built with vinext, Tailwind CSS, Motion, and Cloudflare Workers.",
- *   image: "/images/projects/portfolio.png",
- *   imageAlt: "Screenshot of Christian Mahusay's portfolio homepage",
- *   stack: ["Next.js", "TypeScript", "Tailwind CSS", "Cloudflare Workers"],
- *   demoUrl: "https://example.com",
- *   codeUrl: "https://github.com/dev-cmahusay/portfolio",
- *   year: "2026",
- * }
+ * Add screenshots under `public/images/projects/` and set `image: "/images/projects/<file>.png"`
+ * on any entry below to replace its reserved image placeholder slot.
  */
-export const projects: ProjectItem[] = [];
+export const projects: ProjectItem[] = [
+  {
+    id: "education-scholarship-management-system",
+    title: "Education & Scholarship Management System",
+    badge: "Capstone · School Project",
+    year: "2025 – 2026",
+    summary:
+      "Web-based scholarship management platform featuring administrative dashboards, database operations, scholar record management, and reporting.",
+    imageAlt: "Preview of the Education & Scholarship Management System",
+    imageHint: "public/images/projects/scholarship-system.png",
+    stack: ["Laravel", "React.js", "Tailwind CSS", "MySQL"],
+  },
+  {
+    id: "attendance-management-system",
+    title: "Attendance Management System",
+    badge: "School Project",
+    year: "2025",
+    summary:
+      "Fullstack attendance tracking system built with attendance record management, an overview dashboard, and report generation.",
+    imageAlt: "Preview of the Attendance Management System",
+    imageHint: "public/images/projects/attendance-system.png",
+    stack: ["Node.js", "React.js", "Tailwind CSS", "MySQL"],
+  },
+  {
+    id: "library-management-system",
+    title: "Library Management System",
+    badge: "School Project",
+    year: "2024",
+    summary:
+      "Database-driven library management system for organizing books, member records, and borrowing workflows.",
+    imageAlt: "Preview of the Library Management System",
+    imageHint: "public/images/projects/library-system.png",
+    stack: ["PHP", "JavaScript", "Bootstrap", "MySQL"],
+  },
+];

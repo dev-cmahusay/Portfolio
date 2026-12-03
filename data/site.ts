@@ -4,25 +4,25 @@ export const siteConfig: SiteConfig = {
   name: "Christian Mahusay",
   role: "Web Developer",
   tagline:
-    "Building reliable, accessible fullstack web applications from interface to deployment.",
+    "BS Information Technology graduate building practical fullstack web applications, structured data systems, and dependable IT solutions.",
   location: "Valenzuela City, Philippines",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ??
     "https://cmahusay-portfolio.dev-cmahusay.workers.dev",
   seoDescription:
-    "Fullstack web developer portfolio of Christian Mahusay — web development projects, skills, experience, certificates, and contact.",
+    "Portfolio of Christian Mahusay — BS Information Technology graduate and Web Developer experienced in fullstack web applications, data management, and IT support.",
   about: {
-    headline: "Fullstack focus, structured execution.",
+    headline: "Practical fullstack development, backed by hands-on IT experience.",
     paragraphs: [
-      "I am a web developer focused on building clear, responsive, and maintainable fullstack applications. I care about readable code, accessible interfaces, and shipping software that solves practical problems.",
-      "Replace this short introduction in data/site.ts with your own story, focus areas, and what kind of web development work or team you are looking to contribute to next.",
+      "I am a BS Information Technology graduate (Major in Information Management) focused on building clear, organized, and database-driven web applications. My background spans dashboards, record management, reporting systems, and structured data workflows.",
+      "Alongside web development, I handle real-world IT support—maintaining computer laboratories, troubleshooting hardware and printers, upgrading laptops, and supporting staff software needs. I adapt quickly to new languages and frameworks and use AI-assisted coding workflows to build faster while keeping code clean, tested, and reliable.",
     ],
     highlights: [
-      { label: "Focus", value: "Fullstack Web Development" },
-      { label: "Based in", value: "Valenzuela City, PH" },
-      { label: "Availability", value: "Open to opportunities" },
+      { label: "Degree", value: "BS Information Technology" },
+      { label: "Focus", value: "Fullstack Web & Systems" },
+      { label: "Workflow", value: "AI-Assisted Dev · Fast Adapter" },
     ],
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   links: {
     email: "dev.cmahusay@gmail.com",

@@ -1,7 +1,7 @@
-import { Database, Globe, Layers, Server } from "lucide-react";
+import { Database, Globe, Layers, Server, Sparkles } from "lucide-react";
 import { SectionShell } from "@/components/layout/SectionShell";
 import { StaggerGrid, StaggerItem } from "@/components/motion/StaggerGrid";
-import { skillGroups } from "@/data/skills";
+import { skillGroups, skillsFootnote } from "@/data/skills";
 import type { SkillGroup } from "@/types/portfolio";
 
 const categoryIcons: Record<SkillGroup["id"], typeof Layers> = {
@@ -73,6 +73,18 @@ export function SkillsSection() {
           );
         })}
       </StaggerGrid>
+
+      <div className="mt-8 flex items-start gap-3.5 rounded-xl border border-offwhite/20 bg-navy p-5 sm:items-center sm:p-6">
+        <span
+          aria-hidden="true"
+          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-orange text-navy"
+        >
+          <Sparkles className="h-4 w-4" />
+        </span>
+        <p className="text-sm leading-6 text-offwhite/85 sm:text-base">
+          {skillsFootnote}
+        </p>
+      </div>
     </SectionShell>
   );
 }

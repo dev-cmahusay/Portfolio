@@ -6,12 +6,17 @@ import type { ExperienceItem } from "@/types/portfolio";
 export const experiences: ExperienceItem[] = [
   {
     id: "dalandanan-nhs-admin-aide",
-    role: "Administrative Aide (COS)",
+    role: "Administrative Aide (COS) & Contractual IT Support",
     organization: "Dalandanan National High School",
-    period: "Current",
+    period: "Sep 2026 – Present",
     current: true,
-    duties: [],
-    note: "Start date and key responsibilities to be added.",
+    duties: [
+      "Supported day-to-day school administrative tasks, records, and office documentation.",
+      "Set up, installed, and troubleshot hardware and software across school computer laboratories.",
+      "Diagnosed and repaired office and school printers to keep daily operations running smoothly.",
+      "Installed and configured software for teaching and non-teaching personnel.",
+      "Performed hardware maintenance and SSD upgrades on staff and school laptops.",
+    ],
   },
   {
     id: "svcg-it-intern",
@@ -26,8 +31,8 @@ export const experiences: ExperienceItem[] = [
     ],
   },
   {
-    id: "valenzuela-admin-aide-1",
-    role: "Admin Aide I (Job Order)",
+    id: "valenzuela-admin-aide",
+    role: "Administrative Aide (Job Order)",
     organization: "Valenzuela City Government",
     period: "Jun – Sep 2024",
     duties: [
