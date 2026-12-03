@@ -12,7 +12,7 @@ export function ProjectsSection() {
 
   return (
     <SectionShell
-      description="Academic and capstone web systems built across fullstack frameworks, databases, and reporting dashboards."
+      description="Personal side projects and academic web systems built across fullstack frameworks, databases, and reporting dashboards."
       eyebrow="Projects"
       id="projects"
       indexLabel="03"
@@ -27,18 +27,28 @@ export function ProjectsSection() {
           title="Featured projects on the way"
         />
       ) : (
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-2">
           {projects.map((project) => (
             <article
               className="group flex flex-col overflow-hidden rounded-xl border border-navy/20 bg-offwhite transition-transform duration-200 ease-out hover:-translate-y-1"
               key={project.id}
             >
               {/* Reserved 16:10 screenshot container with 200ms hover zoom */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-navy/15 bg-navy">
+              <div
+                className={
+                  project.image && project.imageFit === "contain"
+                    ? "relative aspect-[16/10] w-full overflow-hidden border-b border-navy/15 bg-white p-4"
+                    : "relative aspect-[16/10] w-full overflow-hidden border-b border-navy/15 bg-navy"
+                }
+              >
                 {project.image ? (
                   <img
                     alt={project.imageAlt}
-                    className="h-full w-full object-cover transition-transform duration-200 ease-out group-hover:scale-[1.04]"
+                    className={
+                      project.imageFit === "contain"
+                        ? "h-full w-full object-contain transition-transform duration-200 ease-out group-hover:scale-[1.04]"
+                        : "h-full w-full object-cover transition-transform duration-200 ease-out group-hover:scale-[1.04]"
+                    }
                     loading="lazy"
                     src={project.image}
                   />

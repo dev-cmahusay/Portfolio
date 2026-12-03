@@ -55,6 +55,7 @@ export interface ProjectItem {
   /** Optional path under public/ (e.g. "/images/projects/app.png"). Omit to render an image slot placeholder. */
   image?: string;
   imageAlt: string;
+  imageFit?: "cover" | "contain";
   imageHint?: string;
   badge?: string;
   stack: string[];

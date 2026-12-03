@@ -6,6 +6,28 @@ import type { ProjectItem } from "@/types/portfolio";
  */
 export const projects: ProjectItem[] = [
   {
+    id: "tms-portal",
+    title: "Ticket Management System (TMS Portal)",
+    badge: "Side Project",
+    year: "2026",
+    summary:
+      "Personal side project built for fun and practice—a responsive multi-department ticketing portal with live ticket counts, 30-day resolution metrics, department queues, handler workload tracking, email notifications, and Turnstile protection.",
+    image: "/images/projects/tms-portal.png",
+    imageAlt:
+      "Desktop, tablet, and mobile preview of the TMS Portal dashboard showing open tickets, resolution metrics, and department tables",
+    imageFit: "contain",
+    stack: [
+      "SvelteKit",
+      "Tailwind CSS",
+      "Supabase",
+      "Cloudflare Workers",
+      "Turnstile",
+      "Resend",
+    ],
+    demoUrl: "https://tms.dev-cmahusay.workers.dev",
+    codeUrl: "https://github.com/dev-cmahusay/TMS",
+  },
+  {
     id: "education-scholarship-management-system",
     title: "Education & Scholarship Management System",
     badge: "Capstone · School Project",
