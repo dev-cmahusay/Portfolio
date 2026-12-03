@@ -47,8 +47,10 @@ export const projects: ProjectItem[] = [
     year: "2025",
     summary:
       "Fullstack attendance tracking system built with attendance record management, an overview dashboard, and report generation.",
-    imageAlt: "Preview of the Attendance Management System",
-    imageHint: "public/images/projects/attendance-system.png",
+    image: "/images/projects/attendance-system.jpg",
+    imageAlt:
+      "Laptop and mobile preview of the Attendance Management System admin dashboard showing attendance rate, classes, schedules, and quick actions",
+    imageFit: "contain",
     stack: ["Node.js", "React.js", "Tailwind CSS", "MySQL"],
   },
   {
@@ -58,8 +60,10 @@ export const projects: ProjectItem[] = [
     year: "2024",
     summary:
       "Database-driven library management system for organizing books, member records, and borrowing workflows.",
-    imageAlt: "Preview of the Library Management System",
-    imageHint: "public/images/projects/library-system.png",
+    image: "/images/projects/library-system.jpg",
+    imageAlt:
+      "Laptop and mobile preview of the Library Management System showing book catalog search, ISBN listings, and borrowing status",
+    imageFit: "contain",
     stack: ["PHP", "JavaScript", "Bootstrap", "MySQL"],
   },
 ];
