@@ -6,7 +6,7 @@ import type { ExperienceItem } from "@/types/portfolio";
 export const experiences: ExperienceItem[] = [
   {
     id: "dalandanan-nhs-admin-aide",
-    role: "Administrative Aide & IT Support (Contract of Service)",
+    role: "Administrative Aide (COS)",
     organization: "Dalandanan National High School",
     period: "Sep 2026 – Present",
     current: true,
