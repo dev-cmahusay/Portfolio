@@ -54,6 +54,19 @@ export const projects: ProjectItem[] = [
     stack: ["Node.js", "React.js", "Tailwind CSS", "MySQL"],
   },
   {
+    id: "ecommerce-budget-management",
+    title: "Budget Management Module (E-Commerce Financials)",
+    badge: "School Project",
+    year: "2025",
+    summary:
+      "Financials and budget management module built as part of an e-commerce system—supporting department budget allocation, search and status filtering, remaining balance tracking, utilization charts, and reporting.",
+    image: "/images/projects/budget-management.jpg",
+    imageAlt:
+      "Laptop and mobile preview of the Budget Management module showing department budget allocations, utilization donut chart, and spending distribution",
+    imageFit: "contain",
+    stack: ["PHP", "JavaScript", "MySQL", "Chart.js"],
+  },
+  {
     id: "library-management-system",
     title: "Library Management System",
     badge: "School Project",
