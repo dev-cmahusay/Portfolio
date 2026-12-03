@@ -12,9 +12,9 @@ export const projects: ProjectItem[] = [
     year: "2026",
     summary:
       "Personal side project built for fun and practice—a responsive multi-department ticketing portal with live ticket counts, 30-day resolution metrics, department queues, handler workload tracking, email notifications, and Turnstile protection.",
-    image: "/images/projects/tms-portal.png",
+    image: "/images/projects/tms-portal.jpg",
     imageAlt:
-      "Desktop, tablet, and mobile preview of the TMS Portal dashboard showing open tickets, resolution metrics, and department tables",
+      "Laptop and mobile preview of the TMS Portal dashboard showing open tickets, resolution metrics, and department tables",
     imageFit: "contain",
     stack: [
       "SvelteKit",
@@ -34,8 +34,10 @@ export const projects: ProjectItem[] = [
     year: "2025 – 2026",
     summary:
       "Web-based scholarship management platform featuring administrative dashboards, database operations, scholar record management, and reporting.",
-    imageAlt: "Preview of the Education & Scholarship Management System",
-    imageHint: "public/images/projects/scholarship-system.png",
+    image: "/images/projects/scholarship-system.jpg",
+    imageAlt:
+      "Laptop and mobile preview of the GoServePH Education and Scholarship Management System portal",
+    imageFit: "contain",
     stack: ["Laravel", "React.js", "Tailwind CSS", "MySQL"],
   },
   {
