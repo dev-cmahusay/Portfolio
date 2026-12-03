@@ -8,7 +8,7 @@ export const siteConfig: SiteConfig = {
   location: "Valenzuela City, Philippines",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ??
-    "https://cmahusay-portfolio.dev-cmahusay.workers.dev",
+    "https://portfolio.dev-cmahusay.workers.dev",
   seoDescription:
     "Portfolio of Christian Mahusay — BS Information Technology graduate and Web Developer experienced in fullstack web applications, data management, and IT support.",
   about: {

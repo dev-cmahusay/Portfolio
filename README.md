@@ -46,6 +46,6 @@ All dynamic sections read from typed files in `data/`, so adding entries require
    ```
 3. Set your Resend API key secret on the deployed Worker:
    ```bash
-   npx wrangler secret put RESEND_API_KEY --name cmahusay-portfolio
+   npx wrangler secret put RESEND_API_KEY --name portfolio
    ```
    Optionally set `CONTACT_FORM_SECRET` and `CONTACT_FROM_EMAIL` the same way.
