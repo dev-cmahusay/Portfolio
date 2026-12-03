@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#0F172A" />
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="none" stroke="#FF6B35" stroke-width="3" />
+  <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#F4F1EA">CM</text>
+</svg>
